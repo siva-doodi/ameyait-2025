@@ -3,7 +3,7 @@ import Link from "next/link";
 import { FaLaptopCode, FaMobileAlt, FaCloud, FaPalette, FaRocket, FaRobot, FaCheckCircle, FaStar, FaHandshake, FaTrophy } from 'react-icons/fa';
 
 export default function PortfolioPage() {
-    
+
     // --- Re-mapping the provided CSS variables to local constants for cleaner JSX ---
     const colors = {
         primaryText: "var(--color-primary-text)", // #334EAC (Deep Blue)
@@ -24,13 +24,13 @@ export default function PortfolioPage() {
     ];
 
     return (
-        <main 
+        <main
             style={{ backgroundColor: colors.white, color: colors.secondaryText }}
             className="min-h-screen font-sans"
         >
             {/* ===================== HERO - Emphasis on Professionalism ===================== */}
-            <section 
-                style={{ backgroundColor: colors.primaryBg, color: colors.primaryText }} 
+            <section
+                style={{ backgroundColor: colors.primaryBg, color: colors.primaryText }}
                 className="px-6 md:px-24 py-32 text-center border-b-4 border-white shadow-inner"
             >
                 <p className="text-xl font-medium mb-3">
@@ -40,8 +40,8 @@ export default function PortfolioPage() {
                     Engineering <span style={{ color: colors.primaryText }}>Reliability.</span> Delivering <span style={{ color: colors.tertiaryBg }}>Impact.</span>
                 </h1>
 
-                <p 
-                    style={{ color: colors.secondaryText }} 
+                <p
+                    style={{ color: colors.secondaryText }}
                     className="mt-6 text-xl max-w-4xl mx-auto"
                 >
                     We help businesses design, build, and scale high-quality software products that are engineered for performance and sustained growth.
@@ -49,31 +49,31 @@ export default function PortfolioPage() {
 
                 <div className="mt-12 flex justify-center gap-6">
                     <Link href="/contact" passHref legacyBehavior>
-                        <a 
+                        <a
                             style={{ backgroundColor: colors.primaryText, color: colors.white }}
                             className="px-10 py-4 rounded-lg font-bold shadow-xl transition duration-300 transform hover:scale-[1.03] hover:shadow-2xl"
                         >
                             Start Your Project Today
                         </a>
                     </Link>
-                    
+
                 </div>
             </section>
 
             {/* ===================== ABOUT - Clean Introduction ===================== */}
-            <section 
-                style={{ backgroundColor: colors.white }} 
+            <section
+                style={{ backgroundColor: colors.white }}
                 className="py-24 px-6 md:px-24"
             >
                 <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-12 items-center">
                     <div className="md:col-span-1 text-center md:text-left">
-                        <h2  className="text-4xl font-extrabold mb-4">
+                        <h2 className="text-4xl font-extrabold mb-4">
                             Who We Are
                         </h2>
                         <div style={{ backgroundColor: colors.tertiaryBg }} className="h-1 w-20 mx-auto md:mx-0 rounded-full"></div>
                     </div>
-                    <p 
-                        style={{ color: colors.secondaryText }} 
+                    <p
+                        style={{ color: colors.secondaryText }}
                         className="md:col-span-2 text-lg leading-relaxed"
                     >
                         We are a dedicated team of senior engineers and designers committed to ethical, transparent, and quality-driven software development. Our focus is not just on writing code, but on delivering measurable business value and setting a foundation for long-term technical excellence.
@@ -82,8 +82,8 @@ export default function PortfolioPage() {
             </section>
 
             {/* ===================== SERVICES - Clear Value Proposition ===================== */}
-            <section 
-                style={{ backgroundColor: colors.secondaryBg }} 
+            <section
+                style={{ backgroundColor: colors.secondaryBg }}
                 className="py-24 px-6 md:px-24"
             >
                 <div className="max-w-6xl mx-auto text-center">
@@ -114,8 +114,8 @@ export default function PortfolioPage() {
             </section>
 
             {/* ===================== STATS - Building Credibility ===================== */}
-            <section 
-                style={{ backgroundColor: colors.tertiaryBg }} 
+            <section
+                style={{ backgroundColor: colors.tertiaryBg }}
                 className="py-16 px-6 md:px-24"
             >
                 <div className="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-10 text-center text-white">
@@ -135,9 +135,9 @@ export default function PortfolioPage() {
 
 
             {/* ===================== CASE STUDIES - Showcase (Key Selling Point) ===================== */}
-            <section 
-                id="work" 
-                style={{ backgroundColor: colors.white }} 
+            <section
+                id="work"
+                style={{ backgroundColor: colors.white }}
                 className="py-24 px-6 md:px-24"
             >
                 <div className="max-w-6xl mx-auto text-center">
@@ -174,7 +174,7 @@ export default function PortfolioPage() {
                             >
                                 <h3 style={{ color: colors.primaryText }} className="text-xl font-bold">{project.title}</h3>
                                 <p style={{ color: colors.secondaryText }} className="mt-3 text-base leading-relaxed">{project.desc}</p>
-                                
+
                                 <div className="mt-4 flex flex-wrap gap-2">
                                     {project.tags.map((tag, j) => (
                                         <span key={j} className="text-xs font-medium px-3 py-1 rounded-full" style={{ backgroundColor: colors.primaryBg, color: colors.primaryText }}>
@@ -196,8 +196,8 @@ export default function PortfolioPage() {
 
 
             {/* ===================== WHY CHOOSE US - Trust & Differentiation ===================== */}
-            <section 
-                style={{ backgroundColor: colors.secondaryBg }} 
+            <section
+                style={{ backgroundColor: colors.secondaryBg }}
                 className="py-24 px-6 md:px-24"
             >
                 <div className="max-w-6xl mx-auto text-center">
@@ -223,11 +223,11 @@ export default function PortfolioPage() {
 
 
             {/* ===================== CTA - Final Push ===================== */}
-            <section 
-                style={{ backgroundColor: colors.white }} 
+            <section
+                style={{ backgroundColor: colors.white }}
                 className="max-w-6xl mx-auto px-6 md:px-24 py-20"
             >
-                <div 
+                <div
                     className="rounded-xl p-14 text-center shadow-2xl border-2"
                     style={{ background: `linear-gradient(135deg, ${colors.primaryBg}, ${colors.white})`, borderColor: colors.primaryText }}
                 >
@@ -240,14 +240,14 @@ export default function PortfolioPage() {
                     </p>
 
                     <div className="mt-8 flex justify-center gap-4">
-                        <Link href="/contact" passHref legacyBehavior>
-                            <a 
-                                style={{ backgroundColor: colors.primaryText, color: colors.white }}
-                                className="px-10 py-4 rounded-lg font-bold shadow-xl transition duration-300 hover:scale-105"
-                            >
-                                Book Your Consultation
-                            </a>
+                        <Link
+                            href="/contact"
+                            className="px-10 py-4 rounded-lg font-bold shadow-xl transition duration-300 transform hover:scale-[1.03] hover:shadow-2xl"
+                            style={{ backgroundColor: colors.primaryText, color: colors.white }}
+                        >
+                            Start Your Project Today
                         </Link>
+
                     </div>
                 </div>
             </section>
